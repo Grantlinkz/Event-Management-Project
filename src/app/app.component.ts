@@ -3,6 +3,7 @@
 import { Component, OnInit } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { FormsModule } from '@angular/forms';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { CommonModule } from '@angular/common';
 import { ApiService } from './api.service';
 import { ToastrService } from 'ngx-toastr';
@@ -10,9 +11,9 @@ import { ToastrService } from 'ngx-toastr';
 @Component({
     selector: 'app-root',
     standalone: true,
-    imports: [RouterOutlet, FormsModule, CommonModule],
+    imports: [FormsModule, CommonModule],
     templateUrl: './app.component.html',
-    styleUrl: './app.component.css',
+    styleUrl: './app.component.scss',
 })
 export class AppComponent implements OnInit {
     title: string = '';
