@@ -316,4 +316,4 @@ This project is licensed under the ISC License - see the LICENSE file for detail
 ---
 
 **Last Updated**: December 2025
-**Maintainer**: @Grantlinkz
+**Developer**: @Grantlinkz
